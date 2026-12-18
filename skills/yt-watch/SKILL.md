@@ -19,8 +19,8 @@ python3 watch.py https://youtu.be/VIDEO_ID "your own question"  # ask about the 
 
 Needs a free Google AI Studio key: injected by the proxy for generativelanguage.googleapis.com,
 or set as `GEMINI_API_KEY`. Public and unlisted videos only; private ones fail.
-The free tier allows about 20 requests a day per model; a 429 "quota exceeded" means wait until
-tomorrow or pass a different model.
+The free tier allows about 20 requests a day per model; a 429 "quota exceeded" on both models
+(watch.py falls back to the lite one by itself) means wait until tomorrow.
 
 ## Using the output
 
