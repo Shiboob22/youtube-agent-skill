@@ -17,7 +17,8 @@ python3 deadair.py transcript.srt --floor 0.35 --json
 ```
 
 No transcript yet? Ask for one, or produce one first - `whisper`, `faster-whisper`, or the caption
-track YouTube generates on an unlisted upload all work. Do not guess at timings.
+track YouTube generates on an unlisted upload all work. Do not guess at timings. Not the Gemini
+`transcribe.py` in yt-chapters: its whole-second cues hide every pause.
 
 ## What it finds
 

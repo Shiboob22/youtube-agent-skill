@@ -12,6 +12,10 @@ description: >-
 python3 chapters.py transcript.srt --target 8
 ```
 
+No transcript? `python3 transcribe.py video.mp4 > transcript.srt` makes one with Gemini
+(free AI Studio key, injected by the proxy or set as `GEMINI_API_KEY`). Timings are to the
+second - fine for chapters, Shorts and retention, too coarse for yt-edit's dead-air cuts.
+
 ## The rules, which are not optional
 
 A chapter list that breaks any of these silently does not become chapters at all - the block just
