@@ -1,6 +1,6 @@
 # The YouTube agent skill
 
-Twelve Claude skills that run a YouTube channel. Free, MIT, no signup. Eleven need no API key;
+Thirteen Claude skills that run a YouTube channel. Free, MIT, no signup. Twelve need no API key;
 `yt-watch` and `transcribe.py` use a free Google AI Studio (Gemini) key so Claude can watch video.
 
 One of them writes your script off 21 hook formulas and scores the hook before you waste a take on
@@ -47,7 +47,7 @@ Then spend ten minutes on [`templates/voice.md`](templates/voice.md). Copy it to
 my voice.md from these". Every skill reads that file. It matters more here than anywhere else,
 because you have to say the words out loud.
 
-## The twelve
+## The thirteen
 
 | command | what it does |
 | --- | --- |
@@ -62,6 +62,7 @@ because you have to say the words out loud.
 | `/yt-seo` | The description, the tags that are worth having, and the three queries this should win. |
 | `/yt-chapters` | Chapters from a transcript, validated against YouTube's own rules so they render. |
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
+| `/yt-editor` | An editor's judgment from 17 tutorials: pacing, cuts, B-roll, motion, sound, each rule cited to its video and timestamp. |
 | `/yt-watch` | Paste a YouTube link: Gemini watches it and returns what is said and what is shown, timestamped. |
 
 ## The six tools
