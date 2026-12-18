@@ -9,7 +9,7 @@ Key: GEMINI_API_KEY, or a proxy that injects it (then any placeholder works).
 import base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 
 URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
-PROMPT = ("Transcribe this audio verbatim, including filler words (um, uh, like) and repeated "
+PROMPT = ("Transcribe this audio verbatim in its original language and script (never transliterate), including filler words (um, uh, like) and repeated "
           "false starts. Output ONLY valid SRT: one cue per phrase, max ~8 seconds each, "
           "timestamps HH:MM:SS,mmm as accurate as you can. No commentary, no code fences.")
 
