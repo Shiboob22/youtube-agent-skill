@@ -1,7 +1,7 @@
 # The YouTube agent skill
 
-Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to
-connect.
+Twelve Claude skills that run a YouTube channel. Free, MIT, no signup. Eleven need no API key;
+`yt-watch` and `transcribe.py` use a free Google AI Studio (Gemini) key so Claude can watch video.
 
 One of them writes your script off 21 hook formulas and scores the hook before you waste a take on
 it. One lints the title and the thumbnail as a single pairing, because writing them separately is
@@ -47,7 +47,7 @@ Then spend ten minutes on [`templates/voice.md`](templates/voice.md). Copy it to
 my voice.md from these". Every skill reads that file. It matters more here than anywhere else,
 because you have to say the words out loud.
 
-## The eleven
+## The twelve
 
 | command | what it does |
 | --- | --- |
@@ -62,6 +62,7 @@ because you have to say the words out loud.
 | `/yt-seo` | The description, the tags that are worth having, and the three queries this should win. |
 | `/yt-chapters` | Chapters from a transcript, validated against YouTube's own rules so they render. |
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
+| `/yt-watch` | Paste a YouTube link: Gemini watches it and returns what is said and what is shown, timestamped. |
 
 ## The six tools
 
@@ -75,6 +76,8 @@ python3 skills/yt-edit/deadair.py transcript.srt               # edit decision l
 python3 skills/yt-chapters/chapters.py transcript.srt          # validated chapters
 python3 skills/yt-retention/retention.py retention.csv         # where they left, and why
 python3 skills/yt-viral/swipe.py collected.json --min 2.0      # outliers by own-channel multiple
+python3 skills/yt-watch/watch.py https://youtu.be/ID           # Gemini: words + visuals (key)
+python3 skills/yt-chapters/transcribe.py video.mp4 > t.srt     # Gemini: SRT from a file (key)
 ```
 
 ## The fine print
