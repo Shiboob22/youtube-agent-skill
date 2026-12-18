@@ -1,7 +1,7 @@
 ---
 name: yt-editor
 description: >-
-  A YouTube video editor's judgment, distilled from 17 editing tutorials: pacing,
+  A YouTube video editor's judgment, distilled from 18 editing tutorials: pacing,
   cuts, B-roll, motion and sound, aimed at retention and not tied to one editing
   app. Use for "how should I edit this", "plan my edit", "review my edit", "make
   this more engaging", "why does this feel slow", an edit plan from a script or
@@ -144,16 +144,18 @@ Jump cuts are fine when they suit the tone; sometimes make them a style instead 
 ## Where the tutorials disagree
 
 - **Breaths.** Herman (00:37) describes the retention style as "rapid fire, no silences, no room for
-  breaths"; Runia (03:59) and Film Editing Pro (01:38) want pace varied and emotional moments given
-  room. Tight by default, with deliberate breathers at emotional beats.
-- **Shot length.** 1-2 s once the shot has landed (Film Editing Pro 01:16), against letting about three
+  breaths"; Runia (03:59), Film Editing Pro (01:38) and CodeLucky (03:47) want pace varied and
+  breathing room so fast cutting does not tire viewers. Tight by default, with deliberate breathers at emotional beats.
+- **Shot length.** 1-2 s once the shot has landed (Film Editing Pro 01:16), against "hold shots for
+  2-3 seconds minimum" (CodeLucky 03:53), letting about three
   stock clips run longer so viewers can take them in (Kerr 04:24) and not cutting short for its own
   sake (Leo 05:39). Explanation shots stay up long enough to be read.
 - **Cutting on the beat.** Land actions on beats (Runia 08:21), but every cut on the beat goes stale
   (Runia 07:48). Mix beat cuts with dialogue-led cuts.
 - **Transitions.** Leo uses full-screen transitions (09:59); the DaVinci course says professionals
   mostly stick to cuts and dissolves, and if you notice the transition more than the story it is too
-  much (03:51, 05:35). Cuts by default; a transition only when it marks a real change.
+  much (03:51, 05:35); "minimize transitions and effects - strong cuts tell better stories"
+  (CodeLucky 04:10). Cuts by default; a transition only when it marks a real change.
 
 ## Before export
 
@@ -189,6 +191,7 @@ the video before quoting it as fact.
 | Richards | Jesse Richards, [10 Editing Cuts Every Filmmaker Should Know](https://www.youtube.com/watch?v=YtULPT1aBWM) |
 | Runia | Tim Runia, [5 Editing Mistakes That Ruin Your Videos](https://www.youtube.com/watch?v=dhpazqW_OaU) |
 | naughtyyjuan | [How to Make Your Edits Look Expensive](https://www.youtube.com/watch?v=i_G9pE89jD8) |
+| CodeLucky | [Video Editing Fundamentals (Cuts, Transitions & Pacing)](https://www.youtube.com/watch?v=CcLarHrGbfo) |
 | Be The Cut | [How to Make High Retention Edits](https://www.youtube.com/watch?v=NXVbtp3YrBM) (CapCut; only its scene zoom kept) |
 
 Not used: the YouTube Workshop Week 6 video (lUE18buPjTo) was too long for Gemini to take in one request.

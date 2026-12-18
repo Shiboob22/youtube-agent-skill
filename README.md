@@ -62,7 +62,7 @@ because you have to say the words out loud.
 | `/yt-seo` | The description, the tags that are worth having, and the three queries this should win. |
 | `/yt-chapters` | Chapters from a transcript, validated against YouTube's own rules so they render. |
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
-| `/yt-editor` | An editor's judgment from 17 tutorials: pacing, cuts, B-roll, motion, sound, each rule cited to its video and timestamp. |
+| `/yt-editor` | An editor's judgment from 18 tutorials: pacing, cuts, B-roll, motion, sound, each rule cited to its video and timestamp. |
 | `/yt-watch` | Paste a YouTube link: Gemini watches it and returns what is said and what is shown, timestamped. |
 
 ## The six tools
